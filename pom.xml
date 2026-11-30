@@ -76,17 +76,17 @@
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
     <spring-ai.version>2.1.0</spring-ai.version>
-    <spring-ai-agent-utils.version>0.13.0</spring-ai-agent-utils.version>
+    <spring-ai-agent-utils.version>0.14.0</spring-ai-agent-utils.version>
     <spring-cloud-aws.version>4.2.2</spring-cloud-aws.version>
     <archunit.version>1.5.1</archunit.version>
     <spring-shell.version>4.0.4</spring-shell.version>
-    <graphql-java-extended-scalars.version>24.0</graphql-java-extended-scalars.version>
+    <graphql-java-extended-scalars.version>24.1</graphql-java-extended-scalars.version>
     <LatencyUtils.version>2.0.3</LatencyUtils.version>
     <caffeine.version>3.2.0</caffeine.version>
     <jspecify.version>1.0.1</jspecify.version>
     <checkstyle.version>14.4.0</checkstyle.version>
     <jackson-jq.version>1.6.5</jackson-jq.version>
-    <instancio.version>6.2.1</instancio.version>
+    <instancio.version>6.2.2</instancio.version>
 
     <!-- Cli testing -->
     <wiremock.version>3.13.2</wiremock.version>
