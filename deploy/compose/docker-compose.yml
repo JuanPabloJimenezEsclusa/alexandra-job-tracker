@@ -65,7 +65,7 @@ services:
       start_period: 30s
 
   postgres:
-    image: ${POSTGRES_IMAGE:-postgres:18-alpine}
+    image: ${POSTGRES_IMAGE:-postgres:19-alpine}
     container_name: alexandra-postgres
     hostname: postgres
     restart: unless-stopped
@@ -84,7 +84,7 @@ services:
       start_period: 10s
 
   adminer:
-    image: adminer:6.3.0
+    image: adminer:6.3.1
     container_name: alexandra-adminer
     hostname: adminer
     restart: unless-stopped
@@ -98,7 +98,7 @@ services:
     <<: *default-resources
 
   otel-collector:
-    image: otel/opentelemetry-collector-contrib:0.165.0-386
+    image: otel/opentelemetry-collector-contrib:0.166.0-386
     container_name: alexandra-otel-collector
     hostname: otel-collector
     restart: unless-stopped
@@ -162,7 +162,7 @@ services:
     <<: *default-resources
 
   grafana:
-    image: grafana/grafana:13.3.1
+    image: grafana/grafana:13.3.2
     container_name: alexandra-grafana
     hostname: grafana
     restart: unless-stopped
