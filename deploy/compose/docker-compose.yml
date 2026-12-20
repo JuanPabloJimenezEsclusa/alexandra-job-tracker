@@ -98,7 +98,7 @@ services:
     <<: *default-resources
 
   otel-collector:
-    image: otel/opentelemetry-collector-contrib:0.166.0-386
+    image: otel/opentelemetry-collector-contrib:0.167.0-386
     container_name: alexandra-otel-collector
     hostname: otel-collector
     restart: unless-stopped
@@ -109,7 +109,7 @@ services:
     <<: *default-resources
 
   prometheus:
-    image: prom/prometheus:v3.16.0
+    image: prom/prometheus:v3.17.0
     container_name: alexandra-prometheus
     hostname: prometheus
     restart: unless-stopped
@@ -126,7 +126,7 @@ services:
       start_period: 15s
 
   tempo:
-    image: grafana/tempo:3.1.1
+    image: grafana/tempo:3.1.2
     container_name: alexandra-tempo
     hostname: tempo
     restart: unless-stopped
