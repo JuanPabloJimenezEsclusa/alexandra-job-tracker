@@ -7,7 +7,7 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>4.2.0</version>
+    <version>4.2.1</version>
     <relativePath/>
   </parent>
 
@@ -75,7 +75,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
-    <spring-ai.version>2.1.0</spring-ai.version>
+    <spring-ai.version>2.1.1</spring-ai.version>
     <spring-ai-agent-utils.version>0.14.0</spring-ai-agent-utils.version>
     <spring-cloud-aws.version>4.2.2</spring-cloud-aws.version>
     <archunit.version>1.5.1</archunit.version>
@@ -89,7 +89,7 @@
     <instancio.version>6.2.2</instancio.version>
 
     <!-- Cli testing -->
-    <wiremock.version>3.13.2</wiremock.version>
+    <wiremock.version>3.13.3</wiremock.version>
 
     <!-- Site reports -->
     <inceptionYear>2026</inceptionYear>
@@ -101,11 +101,11 @@
     <reflow-maven-skin.version>2.4.1</reflow-maven-skin.version>
 
     <!-- plugin versions -->
-    <git-commit-id-maven-plugin.version>10.0.2</git-commit-id-maven-plugin.version>
+    <git-commit-id-maven-plugin.version>10.1.1</git-commit-id-maven-plugin.version>
     <git-changelog-maven-plugin.version>2.5.7</git-changelog-maven-plugin.version>
     <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
     <rewrite-maven-plugin.version>6.46.1</rewrite-maven-plugin.version>
-    <pitest-maven.version>1.30.2</pitest-maven.version>
+    <pitest-maven.version>1.31.0</pitest-maven.version>
     <maven-checkstyle-plugin.version>3.6.0</maven-checkstyle-plugin.version>
     <sonar-maven-plugin.version>5.9.0.7382</sonar-maven-plugin.version>
     <maven-site-plugin.version>3.22.0</maven-site-plugin.version>
