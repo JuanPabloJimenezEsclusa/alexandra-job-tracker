@@ -84,7 +84,7 @@ services:
       start_period: 10s
 
   adminer:
-    image: adminer:6.3.1
+    image: adminer:6.3.2
     container_name: alexandra-adminer
     hostname: adminer
     restart: unless-stopped
@@ -162,7 +162,7 @@ services:
     <<: *default-resources
 
   grafana:
-    image: grafana/grafana:13.4.0
+    image: grafana/grafana:13.4.1
     container_name: alexandra-grafana
     hostname: grafana
     restart: unless-stopped
