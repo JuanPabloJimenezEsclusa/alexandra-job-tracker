@@ -105,7 +105,7 @@
     <git-changelog-maven-plugin.version>2.5.7</git-changelog-maven-plugin.version>
     <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
     <rewrite-maven-plugin.version>6.46.1</rewrite-maven-plugin.version>
-    <pitest-maven.version>1.31.0</pitest-maven.version>
+    <pitest-maven.version>1.31.1</pitest-maven.version>
     <maven-checkstyle-plugin.version>3.6.0</maven-checkstyle-plugin.version>
     <sonar-maven-plugin.version>5.9.0.7382</sonar-maven-plugin.version>
     <maven-site-plugin.version>3.22.0</maven-site-plugin.version>
